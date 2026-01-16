@@ -10,7 +10,7 @@
   * ### Wearable Sensors
      
     The wearable sensor is integrated with smart watches to continuously collect physiological data and monitor parameters such as skin temperature, heart rate, activity levels, and sweat loss from the body. These sensors capture real-time data passively without user intervention and transmit it securely to the paired mobile device. The wearable component ensures accurate and continuous data collection throughout daily activities.
-
+  ![image](https://
 * ###  Mobile Application with Biometric Analysis
 
     The mobile application processes data received from the wearable sensor using biometric analysis algorithms. It combines sensor data with user-specific inputs such as age, weight, activity intensity, and environmental factors to estimate hydration levels. The app tracks fluid intake, evaluates hydration status, and provides personalized insights, alerts, and recommendations. This analytical layer converts raw biometric data into meaningful hydration metrics for the user.
