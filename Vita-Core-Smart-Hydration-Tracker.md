@@ -47,4 +47,52 @@ Processed data is securely synchronized with the cloud backend, where it is stor
 ### 8. Insights, Visualization, and Optimization
 The cloud backend supports advanced analytics and trend visualization, allowing users to view daily, weekly, and monthly hydration patterns. Over time, system models improve accuracy and personalization.
 
-![image]()
+![image](https://github.com/AashaaJan30-bot/Aashaa/blob/73e21b97934c6f5edc214f2b6b4b8e8b675d3dc8/ChatGPT%20Image%20Jan%2016%2C%202026%2C%2005_52_37%20PM.png)
+
+## Biometric and User Data Collection Overview
+### Data Collected by Watch Sensors
+
+The wearable sensors integrated into the smart watch collect physiological and activity-related data in real time, including
+* Heart rate – to assess physical exertion and metabolic activity
+
+* Skin temperature – to estimate thermal regulation and fluid loss
+
+* Activity level (steps, motion, intensity) – to determine hydration needs based on movement
+
+* Estimated sweat loss – inferred from activity duration, intensity, and temperature
+
+* Rest and active periods – to understand daily hydration patterns
+
+* Calories burned – used to correlate energy expenditure with fluid requirements 
+
+### Data Collected by the Mobile Application
+
+The mobile application collects user-provided, environmental, and processed biometric data, including
+* User profile data (age, weight, height, gender)
+
+* Daily fluid intake logs (water and other beverages)
+
+* Hydration goals and thresholds
+
+* Time-based drinking patterns
+
+* Environmental factors (ambient temperature, activity context)
+
+* Processed hydration status indicators (hydrated, mildly dehydrated, dehydrated)
+
+* Usage data (app interactions, reminder responses)
+
+## Key Features of Vita Core Hydration Tracker
+
+Real-Time Hydration Monitoring
+Continuously analyzes biometric and activity data to estimate the user’s hydration status in real time.
+
+Smart Hydration Reminders
+Provides timely and adaptive notifications to prompt water intake based on current hydration levels and activity patterns.
+
+Personalized Hydration Goal Setting
+Automatically sets and adjusts daily hydration targets using user profile data, activity intensity, and environmental conditions.
+
+Historical Data Visualization
+Displays daily, weekly, and monthly hydration trends through intuitive charts, enabling users to track progress and identify patterns over time.
+
