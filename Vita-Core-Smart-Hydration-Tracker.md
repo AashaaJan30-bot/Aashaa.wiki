@@ -1,6 +1,5 @@
 #  Vita Core Hydration Tracker
-     -_Designed for smart tracking and better hydration._
-
+         -Designed for smart tracking and better hydration. 
 ## Introduction
  
    Proper hydration is essential for the body to regulate temperature, transport nutrients and oxygen to cells, remove waste through urine and sweat, and keep joints lubricated. It improves brain function, concentration, energy levels, and digestion. Modern lifestyles often make it difficult for people to maintain consistent and adequate hydration. So, Vita Core Wellness Center designed the Vita Core Smart Hydration Tracker to help users achieve and maintain optimal hydration levels throughout their daily routine.
