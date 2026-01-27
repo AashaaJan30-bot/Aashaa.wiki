@@ -1,5 +1,18 @@
 #  Vita Core Hydration Tracker
          -Designed for smart tracking and better hydration. 
+
+## Table Of Content 
+| S.No | Content |
+|--------|------|
+| 1 | [Introduction](#introduction) |
+| 2 | [Core Components of Hydration Tracking System and Functional Overview](#core-components-of-hydration-tracking-system-and-functional-overview) |
+| 3 |[System Workflow: How the Vita Core Hydration Tracking System Works](#system-workflow-how-the-vita-core-hydration-tracking-system-works)|
+| 4 | [Biometric and User Data Collection Overview](#biometric-and-user-data-collection-overview) |
+| 5 | [Key Features of Vita Core Hydration Tracker](#key-features-of-vita-core-hydration-tracker)|
+| 6 | [Key System Benefits](#key-system-benefits) |
+| 7 | [Limitations](#limitations) |
+| 8 | [Conclusion](#conclusion) |
+
 ## Introduction
  
    Proper hydration is essential for the body to regulate temperature, transport nutrients and oxygen to cells, remove waste through urine and sweat, and keep joints lubricated. It improves brain function, concentration, energy levels, and digestion. Modern lifestyles often make it difficult for people to maintain consistent and adequate hydration. So, Vita Core Wellness Center designed the Vita Core Smart Hydration Tracker to help users achieve and maintain optimal hydration levels throughout their daily routine.
@@ -127,7 +140,8 @@ Provides progress indicators and motivational feedback when hydration milestones
 
  The system is intended for general wellness purposes only and is not a medical device. Hydration assessments are algorithm-based and may not precisely reflect actual physiological hydration levels.
 
-## Conclusion: Hydration Made Smarter, Health Made Simpler
+## Conclusion
+**Hydration Made Smarter, Health Made Simpler**
 
 The Vita Core Hydration Tracker transforms everyday hydration into a smart, effortless habit. By combining wearable sensors, intelligent biometric analysis, and a cloud-based backend, the system delivers timely insights and meaningful reminders that fit seamlessly into daily life. It empowers users to stay hydrated without guesswork, improving focus, energy, and overall well-being. Designed as a lifestyle wellness solution, Vita Core leverages technology to turn hydration awareness into consistent action, making smart health choices easier and more engaging.
 
